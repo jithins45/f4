@@ -1,0 +1,6 @@
+projectKey=stst
+serverUrl=http://localhost:9000
+serverVersion=26.12.0.136340
+dashboardUrl=http://localhost:9000/dashboard?id=stst
+ceTaskId=8fd68e84-8d63-4495-9f61-c3b6f4424b5c
+ceTaskUrl=http://localhost:9000/api/ce/task?id=8fd68e84-8d63-4495-9f61-c3b6f4424b5c
